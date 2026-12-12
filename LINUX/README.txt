@@ -39,3 +39,10 @@ Linux File System
     ├── log
     ├── mail
     └── tmp
+
+/bin  => All the commands are present 
+/boot => Bootloader & Kernal related files 
+/dev => All devices (printer, drive, etc..)
+/etc => System configuration files 
+/home => Users' home directory
+/lib => 
