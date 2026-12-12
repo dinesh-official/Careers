@@ -1,3 +1,5 @@
+
+
 Basic commands 
 --------------
 
@@ -40,9 +42,18 @@ Linux File System
     ├── mail
     └── tmp
 
-📁/bin  => All the commands are present 
+/bin  ( Binary )  => Binaries for the basic Linux commands.
+/sbin ( System Binary ) => Binaries for commands used for system maintenance and administrator tasks.
+/root ( Root user's personal space ) => Root user's storage space
+
+/var  ( Variable ) => Files that change frequently are placed here, like logs and caches
+/etc  ( System configuration files ) => 
+
 /boot => Bootloader & Kernal related files 
-/dev => All devices (printer, drive, etc..)
+/dev => All devices (printer, drive, etc.)
 /etc => System configuration files 
-/home => Users' home directory
+/home => Users' home directory and all user storage 
 /lib => 
+
+
+
