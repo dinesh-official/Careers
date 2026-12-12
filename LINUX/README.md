@@ -40,7 +40,7 @@ Linux File System
     ├── mail
     └── tmp
 
-/bin  => All the commands are present 
+📁/bin  => All the commands are present 
 /boot => Bootloader & Kernal related files 
 /dev => All devices (printer, drive, etc..)
 /etc => System configuration files 
