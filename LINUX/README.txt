@@ -1,1 +1,5 @@
-Hi
+Basic commands 
+--------------
+
+Managemental commands 
+----------------------
