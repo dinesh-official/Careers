@@ -1,6 +1,10 @@
 kubernetes 
 -----------
 
+
+Architecture
+--------------
+
                     +-------------------------+
                     |       DEVELOPER         |
                     |       kubectl           |
@@ -66,6 +70,41 @@ kubernetes
                     |       END USERS         |
                     |   Application Access    |
                     +-------------------------+
+
+                +----------------------------------------------------------------------------------+
+
+Breakdown  Architecture    
+----------------------
+
+KUBERNETES CLUSTER
+|
++-- CONTROL PLANE
+|   |
+|   +-- API Server
+|   +-- Scheduler
+|   +-- Controller Manager
+|   +-- etcd
+|
++-- WORKER NODES
+    |
+    +-- Worker Node 1
+    |   +-- Kubelet
+    |   +-- Kube-proxy
+    |   +-- Container Runtime
+    |   +-- Pods
+    |
+    +-- Worker Node 2
+    |   +-- Kubelet
+    |   +-- Kube-proxy
+    |   +-- Container Runtime
+    |   +-- Pods
+    |
+    +-- Worker Node 3
+        +-- Kubelet
+        +-- Kube-proxy
+        +-- Container Runtime
+        +-- Pods
+                    
 
 Kube- prefix is reserved for Kubernetes 
 
