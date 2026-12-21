@@ -1,1 +1,1 @@
-meed.ai -> careers@needl.ai | 
+meed.ai -> careers@needl.ai 
