@@ -130,6 +130,8 @@ Create your own namespace
 
 kubectl create namespace <namespace_name>
 
+kubeclt appy -f <file_name.yaml>
+
 
 Yaml file 
 ---------
@@ -138,6 +140,41 @@ Yaml file
 
 
 -------------------------------------------------------------------------------------------------------------
+Imperative  -> Kubectl commands 
+Declarative -> YAML file 
+
+
+-------------------------------
+
+
+----
+Pod 
+----
+Pod is a functional or Automic unit that runs one or more containers 
+
+We can run multiple containers in a pod 
+
+
+
+apiVersion: v1
+kind: Pod
+metadata:
+  name: nginx
+spec:
+  containers:
+  - name: nginx
+    image: nginx:1.14.2
+    ports:
+    - containerPort: 80
+
+
+
+
+
+
+
+
+
 
 
 
