@@ -120,3 +120,29 @@ Kube-node-lease -> Kubelet heartbeats will be sent to this
 
 Kube-system -> Contains the pods which are required for the Kubernetes system 
 kube-public -> It is publicly accessible across the cluster; it's optional 
+
+
+
+------------------------------------------------------------------------------------------------------------
+
+Create your own namespace 
+-------------------------
+
+kubectl create namespace <namespace_name>
+
+
+Yaml file 
+---------
+
+
+
+
+-------------------------------------------------------------------------------------------------------------
+
+
+
+
+
+
+
+
