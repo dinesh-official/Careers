@@ -1,1 +1,13 @@
-meed.ai -> careers@needl.ai 
+needl.ai 
+---------
+-> careers@needl.ai 
+-> https://needl.ai/careers
+
+
+
+Nextazy Solutions
+
+
+candescent-tech
+---------------
+https://www.linkedin.com/company/candescent-tech/home/
