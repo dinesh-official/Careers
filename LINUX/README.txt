@@ -5,7 +5,7 @@ CTRL+ R = search with history
 
 sudo !! = running the previous cmd with sudo
 
-&! = last word or your previous command 
+&! = last word of your previous command 
 
 cd - = switch between last 2 locations (path)
 
@@ -13,8 +13,11 @@ alias = custom shortcut name for your comments
 
 grep -rni "" . = search the text in all files 
 
+du -sh * | short -h = find large size file 
 
+tail -f = watch live logs
 
+rsync -avh --progress = copy only the changed part by comparing both files
 
 
 
