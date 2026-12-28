@@ -1,3 +1,23 @@
+Short Cuts
+----------
+
+CTRL+ R = search with history 
+
+sudo !! = running the previous cmd with sudo
+
+&! = last word or your previous command 
+
+cd - = switch between last 2 locations (path)
+
+alias = custom shortcut name for your comments 
+
+grep -rni "" . = search the text in all files 
+
+
+
+
+
+
 
 
 Basic commands 
