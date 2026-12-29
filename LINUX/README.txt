@@ -5,7 +5,7 @@ CTRL+ R = search with history
 
 sudo !! = running the previous cmd with sudo
 
-&! = last word of your previous command 
+!& = last word of your previous command 
 
 cd - = switch between last 2 locations (path)
 
