@@ -67,7 +67,7 @@ Microsoft Entra ID (Tenant)
         │
         └── Subscription (Staging)
 
--------------------------------------------------------------------------------------------------
+---------------------
         
             └── Resource Group
                 ├── Virtual Machine
