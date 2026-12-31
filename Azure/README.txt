@@ -22,16 +22,17 @@ Resource Hierarchy
 
 Tenant (Microsoft Entra ID)
   │
-  └── Management Group
+  └── Management Group (1..n)
         │
-        └── Subscription
+        └── Subscription (1..n)
               │
-              └── Resource Group
+              └── Resource Group (1..n)
                     │
                     ├── Virtual Machine
                     ├── Virtual Network
                     ├── Storage Account
-                    └── Database
+                    ├── SQL Database
+                    └── Kubernetes Service (AKS)
 
 
 
