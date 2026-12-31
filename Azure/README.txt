@@ -36,39 +36,4 @@ Tenant (Microsoft Entra ID)
 
 
 
-Microsoft Entra ID (Tenant)
-│
-└── Root Management Group
-    │
-    ├── Management Group (Production)
-    │   │
-    │   ├── Subscription (Production-01)
-    │   │   │
-    │   │   ├── Resource Group (Application)
-    │   │   │   ├── Virtual Machine
-    │   │   │   ├── Virtual Network
-    │   │   │   ├── Load Balancer
-    │   │   │   └── Network Security Group
-    │   │   │
-    │   │   └── Resource Group (Database)
-    │   │       ├── Azure SQL Database
-    │   │       ├── Storage Account
-    │   │       └── Key Vault
-    │   │
-    │   └── Subscription (Production-02)
-    │       └── Resource Group
-    │           └── Resources
-    │
-    └── Management Group (Non-Production)
-        │
-        ├── Subscription (Development)
-        │   └── Resource Group
-        │       ├── Virtual Machine
-        │       └── Storage Account
-        │
-        └── Subscription (Staging)
-            └── Resource Group
-                ├── Virtual Machine
-                └── Azure Kubernetes Service
-                    
---------------------------------------------------------------
+--------------------------------------------------
