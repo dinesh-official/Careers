@@ -66,6 +66,9 @@ Microsoft Entra ID (Tenant)
         │       └── Storage Account
         │
         └── Subscription (Staging)
+
+-------------------------------------------------------------------------------------------------
+        
             └── Resource Group
                 ├── Virtual Machine
                 └── Azure Kubernetes Service
